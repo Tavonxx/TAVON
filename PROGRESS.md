@@ -82,3 +82,6 @@ manifest.webmanifest + iOS meta (standalone, title, status bar "default"); "Add 
 
 ## Phase 11 part 2: offline (service worker): DONE (awaiting approval)
 sw.js (network first with no-cache revalidation; saved copy used when offline or if the network takes >3.5 s; same-origin GET only; never touches data), FILES list guarded by tests/offline.test.js, Settings > App files with "Clear copy and reload", registered only in secure contexts. Verified over localhost with Chrome: 57 files cached, offline reload works with data intact, online always shows the newest file. Not verified on a real iPhone.
+
+## Small add (5 Dec 2026): monthly pay in Work > Month
+Pay block (earned / if you work the plan / no-rate hours) now also on the month card. Checked in headless Chrome 390×844 with sample data (12.5 h × $17.60 = $220.00; plan 180.5 h = $3,176.80). Not checked on a real iPhone. Day-off art redesign: 3 sketches shown (A bed, B pillow + cat, C sofa), waiting for Pee to pick.

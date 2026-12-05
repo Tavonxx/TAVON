@@ -53,7 +53,7 @@ function openPlace(from, demo, rerender) {
     ev.preventDefault();
     try {
       const to = inp.value.trim().replace(/\s+/g, ' '), val = (id) => /** @type {HTMLInputElement} */ (d.querySelector('#' + id)).value;
-      const prevAll = {};
+      /** @type {Record<string,string>} */ const prevAll = {};
       const a = setPlaceInfo(localStorage, from, { start: val('pl-start'), end: val('pl-end') }); Object.assign(prevAll, a.prev);
       let renamed = false;
       if (normPlace(to) !== key || to !== from) { const r = renamePlace(localStorage, from, to); for (const [k, v] of Object.entries(r.prev)) if (!(k in prevAll)) prevAll[k] = v; renamed = r.changed.days + r.changed.rules + r.changed.rates > 0; }

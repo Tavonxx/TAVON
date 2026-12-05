@@ -60,7 +60,8 @@ export function restorePlaces(st, prev) { for (const [k, v] of Object.entries(pr
 
 /** Start / last day at each workplace. Never throws (unreadable = none). @param {Storage} st @returns {Record<string,{start:string,end:string}>} */
 export function readPlaceInfo(st) {
-  const v = parse(st, TAVON_KEYS.placeInfo); const out = {};
+  const v = parse(st, TAVON_KEYS.placeInfo);
+  /** @type {Record<string,{start:string,end:string}>} */ const out = {};
   if (isObj(v)) for (const [k, e] of Object.entries(v)) if (isObj(e)) out[k] = { start: typeof e.start === 'string' ? e.start : '', end: typeof e.end === 'string' ? e.end : '' };
   return out;
 }

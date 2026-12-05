@@ -76,3 +76,6 @@
 - Workplaces: each has its own page (name, first/last day, pay rates with start dates); workplaces you left are not offered in pick lists. New key tavon-place-info.
 - Settings: removed the separate Pay rates row (rates now live inside each workplace page; old link still opens). Pay links on Work page go to Workplaces.
 - Removed the orange focus ring that appeared around the page title after navigation (focus still moves there for screen readers).
+
+## 2026-12-05
+- Work > Month: shows estimated pay for the month (earned so far + "if you work the plan"), same rules as the pay-period view (before tax, hours with no rate reported, not guessed). Fix two type-check warnings in workplace code.
